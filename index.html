@@ -1,0 +1,71 @@
+<div class="min-h-screen bg-[#F4F6F9] text-[#1E293B] font-sans">
+  <!-- Top Navigation Bar -->
+  <header class="bg-[#002060] text-white px-6 py-4 flex justify-between items-center shadow-md">
+    <div class="flex items-center space-x-3">
+      <div class="bg-[#FFC000] text-[#002060] font-black px-3 py-1 rounded-lg text-lg">POS</div>
+      <h1 class="text-xl font-bold tracking-tight">Enterprise Inventory</h1>
+    </div>
+    <div class="flex items-center space-x-4">
+      <button class="p-2 rounded-full hover:bg-blue-900 transition">🔔</button>
+      <div class="flex items-center space-x-2 bg-blue-950 px-3 py-1.5 rounded-full border border-blue-800">
+        <span class="w-2.5 h-2.5 bg-emerald-400 rounded-full"></span>
+        <span class="text-sm font-medium">Terminal #01 Active</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="max-w-7xl mx-auto p-6 space-y-6">
+    
+    <!-- Summary Metrics Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col justify-between">
+        <span class="text-xs uppercase tracking-wider text-[#64748B] font-semibold">Today's Total Sales</span>
+        <div class="flex items-baseline justify-between mt-2">
+          <span class="text-3xl font-extrabold text-[#002060]">₱ 142,500</span>
+          <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded-md">+12.4%</span>
+        </div>
+      </div>
+      
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col justify-between">
+        <span class="text-xs uppercase tracking-wider text-[#64748B] font-semibold">Active Inventory Items</span>
+        <div class="flex items-baseline justify-between mt-2">
+          <span class="text-3xl font-extrabold text-[#002060]">1,284</span>
+          <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded-md">Synced</span>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col justify-between">
+        <span class="text-xs uppercase tracking-wider text-[#64748B] font-semibold">Low Stock Warnings</span>
+        <div class="flex items-baseline justify-between mt-2">
+          <span class="text-3xl font-extrabold text-amber-600">8 Items</span>
+          <span class="text-xs font-bold text-amber-700 bg-amber-50 px-2 py-1 rounded-md">Action Req.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Action Grid -->
+    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+      <h2 class="text-sm font-bold uppercase tracking-wider text-[#64748B] mb-4">Quick Workflows</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+        <button class="flex flex-col items-center justify-center p-4 rounded-xl bg-[#F4F6F9] hover:bg-[#002060] hover:text-white transition group border border-slate-200">
+          <span class="text-2xl mb-2">⚡</span>
+          <span class="text-sm font-semibold group-hover:text-white">New Sale (POS)</span>
+        </button>
+        <button class="flex flex-col items-center justify-center p-4 rounded-xl bg-[#F4F6F9] hover:bg-[#002060] hover:text-white transition group border border-slate-200">
+          <span class="text-2xl mb-2">📦</span>
+          <span class="text-sm font-semibold group-hover:text-white">Scan SKU</span>
+        </button>
+        <button class="flex flex-col items-center justify-center p-4 rounded-xl bg-[#F4F6F9] hover:bg-[#002060] hover:text-white transition group border border-slate-200">
+          <span class="text-2xl mb-2">🔄</span>
+          <span class="text-sm font-semibold group-hover:text-white">Restock Hub</span>
+        </button>
+        <button class="flex flex-col items-center justify-center p-4 rounded-xl bg-[#F4F6F9] hover:bg-[#002060] hover:text-white transition group border border-slate-200">
+          <span class="text-2xl mb-2">📈</span>
+          <span class="text-sm font-semibold group-hover:text-white">Daily Report</span>
+        </button>
+      </div>
+    </div>
+
+  </main>
+</div>
